@@ -1,4 +1,4 @@
-# TheBest
+# Apprendre à utiliser Git
 
 # Rapport de Collaboration Git
 
