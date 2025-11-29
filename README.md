@@ -1,49 +1,26 @@
-# Apprendre à utiliser Git
+# GitProject
 
-# Rapport de Collaboration Git
+Un projet pédagogique pour apprendre et pratiquer Git.
 
-## Informations du Projet
-- Nom du Projet : TheBest
-- Membres de l'équipe :Mathis, Sébastien, Flavio 
-- Lien du Dépôt GitHub :https://github.com/MathisBruel/TheBest.git
+## 📝 Description
 
-## Captures d'Écran Git
+**GitProject** est un site web simple conçu pour présenter les bases de Git et GitHub. Il a servi de support pour l'apprentissage du versioning et du travail collaboratif.
 
-### 1. Configuration Globale
-![!\[Capture Configuration Git\]](<imgGIT/Capture d'écran 2025-03-04 103409.png>)
+## 💡 Contexte
 
-### 2. Gestion des Branches
-![!\[Capture Liste des Branches](<imgGIT/Capture d'écran 2025-01-21 092301.png>)
-![alt text](<imgGIT/Capture d'écran 2025-01-21 100153.png>)
+Ce projet a été réalisé en **première année** d'études supérieures à **SupDeVinci Rennes**. L'objectif principal n'était pas le développement web en soi, mais la maîtrise de l'outil **Git** et de la plateforme **GitHub** (commits, branches, merge, pull requests).
 
-### 3. Historique des Commits
-![!\[Capture Historique Commits\]](<imgGIT/envoie de ma partie 1.png>)
-### 4. Status du Projet
-![alt text](<imgGIT/Capture d'écran 2025-03-04 104656.png>)
-![alt text](<imgGIT/Capture d'écran 2025-03-04 104713.png>)
+## ✨ Contenu
 
-### 5. Graphe des Branches
-![alt text](<imgGIT/Capture d'écran 2025-03-04 105242.png>)
-![alt text](<imgGIT/Capture d'écran 2025-03-04 105255.png>)
-![alt text](<imgGIT/Capture d'écran 2025-03-04 105330.png>)
-## Analyse des Commandes
+- **Introduction** : Qu'est-ce que Git ?
+- **Commandes** : Les commandes essentielles (`init`, `add`, `commit`, `push`, `pull`).
+- **Workflow** : Bonnes pratiques de travail en équipe.
 
-### Nombre total de commits
-- Commande : `git rev-list --count main`
-- Résultat : 24
+## 🛠️ Stack Technique
 
-### Contributions individuelles
-- Développeur 1 : mathis: 12
-- Développeur 2 : sebastien: 5 (avec le readme)
-- Développeur 3 :  flavio 6
+- **Langage** : HTML5, CSS3, JavaScript
+- **Outils** : Git, GitHub
 
-## Défis et Résolutions de Conflits
-- Ne pas être dans le bon dossier
-- Aucun problème de merge car on a créé des fichiers html et css différents.
-- cd 'path'
-- Captures d'écran des conflits
+## 👤 Auteur
 
-## Rétrospective
-- Plusieurs développeurs peuvent travailler simultanément sur le même projet sans se gêner. Chacun peut créer sa propre branche
-- difficultés avec le langage git pour les débutants.
-- les commandes sont mieux rentrés en tête.
+**Mathis Bruel**
